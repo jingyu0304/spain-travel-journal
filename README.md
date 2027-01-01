@@ -21,3 +21,5 @@
 2 月 14 日更新：iryo 06087，08:11 Sevilla-Santa Justa → 10:49 Madrid-Puerta de Atocha（车厢 2，座位 2A，单人 €42.31，票面截图已附）；已购 1 张，余 3 张待买，已列入出发前待办。
 
 2 月 8 日更新：晚餐由 La Flauta（Aribau 23）改为 Vinitus（Carrer del Consell de Cent 333, Eixample，塔帕斯，人均 €20–30，计划 Walk-in），附餐厅信息截图与小红书点餐攻略；巴特罗之家 → 餐厅、餐厅 → 民宿两段步行导航已更新，旧的当日步行路线截图不再使用。
+
+2 月 13 日更新：中午在老城 Calle San José 一带的 La Bartola 用餐（塔帕斯 / 地中海小食），直接到店 Walk-in，不预定；安排在王宫 10:00 与大教堂 13:30 之间，导航路线已加入餐厅点。
