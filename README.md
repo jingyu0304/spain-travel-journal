@@ -25,3 +25,7 @@
 2 月 13 日更新：中午在老城 Calle San José 一带的 La Bartola 用餐（塔帕斯 / 地中海小食），直接到店 Walk-in，不预定；安排在王宫 10:00 与大教堂 13:30 之间，导航路线已加入餐厅点。
 
 2 月 14 日行程调整：抵达后先到皇冠假日酒店寄存行李，下午前往英国宫 Castellana 店（C. de Raimundo Fernández Villaverde 65, Tetuán, 28003 Madrid，门店截图已附）逛街，逛完回酒店放置购物，17:00 前往普拉多博物馆排队；不再安排马德里王宫与马约尔广场，对应旧路线截图已停用清理。
+
+2 月 8 日更新：晚饭后到 Òptica & Audiologia Universitària（Carrer de la Diputació 246, Eixample, 08007 Barcelona）选购香奈儿墨镜，门店截图已附；Vinitus → 墨镜店 → 民宿两段步行导航已补齐。
+
+2 月 14 日购物清单细化：英国宫内采购 mixmara、Dior 土著包；随后前往 Van Cleef & Arpels（C. de José Ortega y Gasset 8, Salamanca, 28006 Madrid）买白五花项链，再到 Druni Perfumerías（Calle Velázquez 34, Salamanca, 28001 Madrid）买罗意威奇迹天光香水，最后回酒店放东西；两家门店截图已附，对应步行 / 公共交通导航已补齐。
