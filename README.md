@@ -17,3 +17,5 @@
 2 月 11 日更新：Perromedio 门店确定为 C. Navas, 29, Granada；教堂到餐厅步行约 950 米、13 分钟，餐厅到阿尔汗布拉宫乘 C32 约 23 分钟，两张路线截图与地点导航已同步。
 
 2 月 12 日更新：Renfe AVANT AV 08525，13:12 Granada → 16:00 Sevilla-Santa Justa（车厢 001，座位 1B，票面截图已附）；当晚 20:45 Teatro Flamenco Sevilla 演出。2 月 13 日 10:00 塞维利亚王宫、13:30 塞维利亚大教堂。
+
+2 月 14 日更新：iryo 06087，08:11 Sevilla-Santa Justa → 10:49 Madrid-Puerta de Atocha（车厢 2，座位 2A，单人 €42.31，票面截图已附）；已购 1 张，余 3 张待买，已列入出发前待办。
